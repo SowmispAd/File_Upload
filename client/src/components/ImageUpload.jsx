@@ -99,7 +99,7 @@ const ImageUpload = ({ onUpload }) => {
 
       {/* Submit Button */}
       <button type="submit" disabled={!selectedFile || !!error}>
-        Upload
+        Upload✨✨
       </button>
     </form>
   );
