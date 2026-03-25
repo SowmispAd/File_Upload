@@ -10,7 +10,7 @@ const CreatePost = () => {
 
   return (
     <div>
-      <h2>Create Post</h2>
+      <h1>Create Your Post💭💭</h1>
       <ImageUpload onUpload={handleUpload} />
     </div>
   );
